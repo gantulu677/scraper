@@ -10,6 +10,7 @@ Python scraper for Shopify product data from [Machines Malaysia](https://www.mac
 - Retries transient HTTP errors, including rate limits and common server errors.
 - Exports product data to JSON and CSV.
 - Continues processing other products when an individual product request fails.
+- Automatically commits the generated JSON data to this repository after a successful GitHub Actions run.
 
 ## Configuration
 
@@ -44,16 +45,16 @@ Generated files:
 
 The **Machines Product Scraper** workflow can be started manually from the repository's **Actions** tab. It is also scheduled daily at 02:00 UTC.
 
-After a run:
+After scraping, the workflow validates that the JSON contains a non-empty product list, then commits changes to `output/machines_products.json` on the default branch. If the JSON has not changed, no commit is created. The CSV remains available as a downloadable workflow artifact but is not committed.
 
-1. Open the workflow run in **Actions**.
-2. Find the **Artifacts** section near the bottom of the run summary.
-3. Download `machines-products-{run_number}`.
+To view the data, open:
 
-The generated JSON and CSV are uploaded as a workflow artifact and are not committed to the repository. Artifacts are retained for 14 days.
+`output/machines_products.json`
+
+The workflow also uploads JSON and CSV as artifacts retained for 14 days.
 
 ## Notes
 
 - The scraper uses the public Shopify-style collection and product JSON endpoints exposed by the target storefront.
 - Respect the website's terms and request limits.
-- A successful workflow run means the script completed; inspect the logs and exported product count to assess source coverage.
+- Inspect workflow logs and the exported product count to assess source coverage.
