@@ -5,3 +5,4 @@ venv/
 .env
 output/*
 !output/.gitkeep
+!output/machines_products.json
