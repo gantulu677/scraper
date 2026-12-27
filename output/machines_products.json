@@ -6,9 +6,9 @@
     "vendor": "Apple",
     "type": "iPhone",
     "description": "iPhone 18 Pro. 6.3-inch ProMotion display, 48MP Fusion Main camera with variable aperture, big leap in battery life and A20 Pro chip.",
-    "price": 549900,
-    "price_min": 549900,
-    "price_max": 549900,
+    "price": 529900,
+    "price_min": 529900,
+    "price_max": 529900,
     "available": true,
     "tags": [
       "cansdd",
@@ -47,10 +47,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 549900,
+        "price": 529900,
         "weight": 0,
         "compare_at_price": 549900,
-        "inventory_quantity": 30,
+        "inventory_quantity": 27,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951417295",
@@ -85,9 +85,9 @@
     "vendor": "Apple",
     "type": "iPhone",
     "description": "iPhone 18 Pro Max. 6.9-inch ProMotion display, 48MP Fusion Main camera with variable aperture, massive leap in battery life and A20 Pro chip.",
-    "price": 599900,
-    "price_min": 599900,
-    "price_max": 599900,
+    "price": 579900,
+    "price_min": 579900,
+    "price_max": 579900,
     "available": true,
     "tags": [
       "cansdd",
@@ -126,7 +126,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 599900,
+        "price": 579900,
         "weight": 0,
         "compare_at_price": 599900,
         "inventory_quantity": 30,
